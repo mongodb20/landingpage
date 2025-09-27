@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripGuy | Your Ultimate Travel Companion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-black': '#1a1a1a',
+                        'accent-blue': '#3b82f6',
+                        'dark-blue': '#1e3a8a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.5), 0 4px 6px -2px rgba(59, 130, 246, 0.2); /* Blue shadow on hover */
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-primary-black text-white font-sans">
+    <div class="non-scrollable-container p-4 sm:p-8">
+        <header class="p-4 mb-6 md:mb-10 border-b border-gray-700/50">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <img src="TGlogo.jpg" 
+                         onerror="this.src='https://placehold.co/40x40/1a1a1a/3b82f6?text=TG'" 
+                         alt="TripGuy TG Logo" 
+                         class="w-10 h-10 object-contain rounded-lg">
+                    <h1 class="text-3xl font-extrabold text-white tracking-widest">TripGUY</h1>
+                </div>
+                <div class="hidden sm:block">
+                    <a href="#download" class="px-4 py-2 bg-accent-blue text-white font-semibold rounded-lg shadow-lg hover:bg-blue-600 transition duration-300 transform hover:scale-105">
+                        Download App
+                    </a>
+                </div>
+            </div>
+            <p class="text-center text-lg sm:text-xl italic mt-3 font-medium text-gray-400">
+                "Jet lag fades, but your notes don’t"
+            </p>
+        </header>
+        <main class="flex-grow grid grid-cols-1 lg:grid-cols-3 gap-6 p-4 pt-0 lg:p-6 fade-in" style="animation-delay: 0.1s;">
+            <section class="lg:col-span-2 flex flex-col justify-start space-y-6">
+                <div class="bg-gray-800 p-6 sm:p-8 rounded-xl shadow-2xl transition duration-500 card-hover">
+                    <h2 class="text-3xl sm:text-4xl font-bold mb-4 text-accent-blue">About TripGuy</h2>
+                    <p class="text-gray-300 leading-relaxed text-base sm:text-lg space-y-3">
+                        <span class="block">TripGuy is the ultimate travel companion, seamlessly blending personal diary keeping with cutting-edge navigation.</span>
+                        <span class="block">Our versatile AI Chatbot simplifies trip planning by offering personalized suggestions based on analysis of global and past user itineraries.</span>
+                        <span class="block">Track your entire journey, from start to destination, with live GPS and detailed route tracking right in the palm of your hand.</span>
+                        <span class="block">Document your adventures privately in a secure diary, or choose to contribute to our global community of shared travel knowledge.</span>
+                        <span class="block">Download TripGuy and transform the way you plan, discover, and document the world's most exciting destinations.</span>
+                    </p>
+                </div>
+            </section>
+
+            <section class="lg:col-span-1 flex flex-col space-y-6">
+                <div class="bg-gray-800 p-6 sm:p-8 rounded-xl shadow-2xl transition duration-500 card-hover flex-grow">
+                    <h2 class="text-2xl font-bold mb-4 text-accent-blue">Key Features</h2>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center space-x-3">
+                            <svg class="w-6 h-6 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9v-8m-4-2H5a2 2 0 00-2 2v4a2 2 0 002 2h4l2-4m-2 4l2-4m-2 4h-2m2 0H9"></path></svg>
+                            <span>AI Trip Planner & Assistant Chatbot</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg class="w-6 h-6 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.723A1.993 1.993 0 013 15.69V5.5c0-.55.45-1 1-1h16c.55 0 1 .45 1 1v10.19a1.993 1.993 0 01-.553 1.637L15 20m-6 0v-3.5a1.5 1.5 0 011.5-1.5h3a1.5 1.5 0 011.5 1.5V20"></path></svg>
+                            <span>Private Travel Diary & Blog Storage</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg class="w-6 h-6 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <span>Live Navigation and Real-Time Tracking</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg class="w-6 h-6 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M12 10a3 3 0 100-6 3 3 0 000 6z"></path></svg>
+                            <span>Public Trip Sharing & Community Inspiration</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                            <span>Built-in Regional Language Translator</span>
+                        </li>
+                    </ul>
+                </div>
+                <div id="download" class="bg-dark-blue p-6 sm:p-8 rounded-xl shadow-2xl transition duration-500 card-hover">
+                    <h2 class="text-2xl font-bold mb-4 text-white">Download TripGuy</h2>
+                    <div class="space-y-3">
+                        <a href="TripGUY.apk" class="flex items-center justify-between p-3 bg-accent-blue rounded-lg font-semibold hover:bg-blue-600 transition duration-300 transform hover:scale-[1.02]">
+                            <span>TripGuy v1.1 (Recommended)</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                        </a>
+                        <a href="TripGUY.apk" class="flex items-center justify-between p-3 bg-gray-700/70 rounded-lg font-semibold hover:bg-gray-700 transition duration-300 transform hover:scale-[1.02]">
+                            <span>TripGuy v1.0 (Legacy)</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+        <footer class="mt-4 p-2 text-center text-sm text-gray-500 border-t border-gray-700/50">
+            &copy; 2024 TripGuy. All Rights Reserved. Travel Smarter.
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('TripGuy Landing Page loaded.');
+        });
+    </script>
+</body>
+</html>
